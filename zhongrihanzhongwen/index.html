@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中日韩中文_中日韩中文学习_中日韩中文翻译</title>
+<meta name="description" content="中日韩中文门户，提供中日韩中文学习、中文翻译、双语对照与跨境中文资讯，服务商务沟通与日常交流。">
+<meta name="keywords" content="中日韩中文,中日韩中文学习,中日韩中文翻译">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.cjkzhongwen.example/">
+<style>
+:root{
+  --ink:#16232e;--ink2:#374a5c;--line:#dde6ee;--bg:#f4f8fb;--card:#ffffff;
+  --brand:#1f6f8b;--brand2:#0f4c5c;--accent:#e36414;--accent2:#f4a261;
+  --muted:#6b8195;--radius:16px;--shadow:0 10px 30px rgba(16,42,60,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;line-height:1.8;font-size:1rem}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand2);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(244,248,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand2);letter-spacing:.5px}
+.logo .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700}
+.nav-toggle{background:var(--brand2);color:#fff;border:0;border-radius:10px;padding:.5rem .85rem;font-size:.95rem;cursor:pointer}
+.nav{display:none}
+.nav.open{display:block;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.5rem 1rem 1rem;box-shadow:var(--shadow)}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.nav a{display:block;padding:.55rem .35rem;border-radius:8px;font-weight:600;color:var(--ink2)}
+.nav a:hover{background:#eef5f9;text-decoration:none;color:var(--brand2)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0f4c5c 0%,#1f6f8b 55%,#2e8ea8 100%);color:#fff;padding:3.2rem 0 2.6rem}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:480px;height:480px;background:radial-gradient(circle,rgba(244,162,97,.45),transparent 70%);border-radius:50%}
+.hero-grid{display:grid;gap:2rem;position:relative;z-index:1}
+.hero .eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.25rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.7rem);letter-spacing:.5px}
+.hero p{color:#dcecf3;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;text-align:center;border:2px solid transparent;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9550c;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(227,100,20,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--brand2);text-decoration:none;transform:translateY(-2px)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(4px)}
+.hero-card h2{font-size:1.05rem;margin-bottom:.6rem;color:#fff}
+.hero-card ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;font-size:.92rem}
+.hero-card li{display:flex;gap:.6rem;color:#e7f2f7}
+.hero-card li::before{content:"◆";color:var(--accent2);font-size:.7rem;line-height:1.9}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin:-1.6rem auto 0;position:relative;z-index:2}
+.stat{background:var(--card);border-radius:var(--radius);padding:1rem;text-align:center;box-shadow:var(--shadow);border-bottom:3px solid var(--brand)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand2)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .tag{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,3.2vw,2rem);margin-top:.3rem}
+.sec-head p{color:var(--ink2)}
+
+.cards{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d3e0}
+.card .thumb{aspect-ratio:16/9;background:#dbe8f0;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0}
+.card-body p{font-size:.92rem;color:var(--ink2);margin:0}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.chip{display:inline-block;background:#eaf3f8;color:var(--brand2);border-radius:999px;padding:.1rem .7rem;font-size:.76rem;font-weight:600}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px}
+.search-box input{width:100%;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{background:#fff;border:1px solid var(--line);color:var(--ink2);border-radius:999px;padding:.45rem 1rem;font-size:.85rem;cursor:pointer;transition:all .2s ease;font-weight:600}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand2)}
+.tag-btn[aria-pressed="true"]{background:var(--brand2);border-color:var(--brand2);color:#fff}
+.no-result{display:none;text-align:center;padding:2rem;color:var(--muted);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* tool/faq */
+.faq-list{display:grid;gap:.8rem;max-width:880px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:box-shadow .25s ease}
+details[open]{box-shadow:var(--shadow);border-color:#b9d3e0}
+summary{cursor:pointer;font-weight:700;color:var(--brand2);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;font-size:.93rem;color:var(--ink2)}
+
+.split{display:grid;gap:1.6rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.panel h3{font-size:1.1rem}
+.phrase{border-left:3px solid var(--accent2);padding:.35rem .8rem;margin-bottom:.8rem;background:#f8fbfd;border-radius:0 8px 8px 0}
+.phrase b{display:block;color:var(--brand2);font-size:.95rem}
+.phrase span{font-size:.88rem;color:var(--ink2)}
+
+/* interaction */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
+.mini{background:#eef5f9;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font-size:.83rem;color:var(--ink2);cursor:pointer;font-weight:600;transition:all .2s ease}
+.mini:hover{background:#dcecf4;color:var(--brand2)}
+.mini.liked{background:#fdece2;border-color:var(--accent2);color:#b3480a}
+.mini.saved{background:#e4f1e8;border-color:#9ec9ac;color:#216b3b}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:var(--brand2);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:200;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* top button */
+.to-top{position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand2);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:all .3s ease;z-index:100;box-shadow:var(--shadow)}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+
+footer{background:#0f2c38;color:#c6dbe5;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;gap:1.6rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a{color:#c6dbe5}
+footer a:hover{color:#ffd9bd}
+.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb0c1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+@media (min-width:768px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .hero-grid{grid-template-columns:1.25fr .85fr;align-items:center}
+  .split{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .nav{display:block!important;position:static;background:none;border:0;padding:0;box-shadow:none}
+  .nav ul{flex-direction:row;gap:.3rem}
+  .nav a{padding:.45rem .85rem}
+  .nav-toggle{display:none}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  section{padding:4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot">中</span>中日韩中文</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#course">中文课程</a></li>
+        <li><a href="#news">双语资讯</a></li>
+        <li><a href="#phrase">对照短语</a></li>
+        <li><a href="#service">服务方案</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">CJK · 中文学习与翻译</span>
+        <h1>中日韩中文</h1>
+        <p>面向中国、日本、韩国三地往来人群的中文服务平台。我们把中文学习、中文翻译、双语对照与跨境资讯整合在同一套体系里，让商务沟通、留学申请与日常生活少绕弯路。无论是零基础入门、日常口语提升，还是合同与产品说明的精准本地化，都能在这里找到对应的内容与方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#course">查看中文课程</a>
+          <a class="btn btn-ghost" href="#news">阅读双语资讯</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台亮点">
+        <h2>平台能为你做什么</h2>
+        <ul>
+          <li>中文学习路径按 HSK 层级拆解，进度可视化</li>
+          <li>中日韩中文翻译支持术语库复用，保持风格统一</li>
+          <li>双语对照素材每日更新，便于语感养成</li>
+          <li>跨境中文顾问一对一答疑，回应实际场景</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="wrap stats" aria-label="平台数据">
+    <div class="stat"><b>12,800+</b><span>双语学习条目</span></div>
+    <div class="stat"><b>3,400+</b><span>翻译术语条目</span></div>
+    <div class="stat"><b>96%</b><span>学员阶段达成率</span></div>
+    <div class="stat"><b>7×12</b><span>在线答疑时长</span></div>
+  </div>
+
+  <section id="course">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Course</span>
+        <h2>中文学习课程体系</h2>
+        <p>中日韩中文课程以真实沟通场景为骨架，把汉字、语法、语音与文化常识放在具体任务中练习。课程按入门、进阶、商务三个阶段推进，每一阶段都提供可下载的任务清单与阶段自测。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh1/640/360" alt="中文入门课堂上学员练习汉字书写" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">入门阶段</span>
+            <h3>零基础中文入门</h3>
+            <p>从声调与拼音开始，搭配常用句型卡片，帮助中文初学者在四周内完成自我介绍、问路与点餐等基础表达。</p>
+            <div class="meta"><span>8 周 · 32 课时</span><span>免费试听</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh2/640/360" alt="中文进阶课堂进行情景对话练习" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">进阶阶段</span>
+            <h3>情景对话与听力强化</h3>
+            <p>围绕职场会议、租房沟通、医疗问诊等场景展开，配合中日韩中文双语对照笔记，提升听说反应速度。</p>
+            <div class="meta"><span>10 周 · 40 课时</span><span>含作业批改</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh3/640/360" alt="商务中文课程学员讨论合同条款" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">商务阶段</span>
+            <h3>商务中文与书面表达</h3>
+            <p>聚焦邮件、报价单、合同条款与演示文稿用语，训练中文书面表达的准确度与礼貌层级。</p>
+            <div class="meta"><span>12 周 · 48 课时</span><span>配术语库</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Insight</span>
+        <h2>中日韩中文资讯精选</h2>
+        <p>这里汇总跨境往来中的中文资讯与语言观察。可以按主题筛选，也可以直接输入词语检索，快速定位与中日韩中文相关的条目。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="newsSearch" placeholder="搜索资讯，例如：商务、翻译、口语" aria-label="搜索资讯">
+        </div>
+        <div class="tags" role="group" aria-label="主题筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="学习" aria-pressed="false">学习</button>
+          <button class="tag-btn" data-tag="翻译" aria-pressed="false">翻译</button>
+          <button class="tag-btn" data-tag="商务" aria-pressed="false">商务</button>
+          <button class="tag-btn" data-tag="文化" aria-pressed="false">文化</button>
+        </div>
+      </div>
+      <div class="cards" id="newsList">
+        <article class="card" data-tag="学习" data-key="中文 学习 口语 记忆 hsk 声调">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh4/640/360" alt="学员使用中文学习卡片记忆词汇" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">学习</span>
+            <h3>中文学习：从“听得出”到“说得出”的三步法</h3>
+            <p>把听力与口语拆成识别、模仿、复述三步，每个环节配一组中日韩中文对照短句，练习节奏更容易坚持。</p>
+            <div class="meta"><span>2026-12-18</span><span>阅读 4 分钟</span></div>
+            <div class="interact">
+              <button class="mini like" data-count="36">♥ 赞 <span>36</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="翻译" data-key="中文 翻译 术语 本地化 合同">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh5/640/360" alt="译员校对标有术语的中文翻译稿件" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">翻译</span>
+            <h3>中文翻译中的术语一致性如何保证</h3>
+            <p>建立术语库、统一称谓与句式模板，再交由双人复核，是中日韩中文翻译项目中控制质量的关键动作。</p>
+            <div class="meta"><span>2026-12-12</span><span>阅读 5 分钟</span></div>
+            <div class="interact">
+              <button class="mini like" data-count="27">♥ 赞 <span>27</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="商务" data-key="中文 商务 邮件 沟通 礼貌">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh6/640/360" alt="商务团队在会议中讨论中文邮件措辞" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">商务</span>
+            <h3>商务中文邮件：礼貌层级的三种写法</h3>
+            <p>同一件事在不同关系中可以有不同说法。掌握请求、确认与致歉三类句式，中文商务沟通会更稳妥。</p>
+            <div class="meta"><span>2026-12-06</span><span>阅读 4 分钟</span></div>
+            <div class="interact">
+              <button class="mini like" data-count="19">♥ 赞 <span>19</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="文化" data-key="中文 文化 饮食 节日 礼仪">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh7/640/360" alt="中日韩三地饮食文化对比的中文介绍" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">文化</span>
+            <h3>从餐桌礼仪看中文表达里的分寸感</h3>
+            <p>敬语、谦辞与委婉说法在中文里同样存在，了解文化差异，能避免日常交流中出现不必要的误会。</p>
+            <div class="meta"><span>2026-11-29</span><span>阅读 6 分钟</span></div>
+            <div class="interact">
+              <button class="mini like" data-count="31">♥ 赞 <span>31</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="学习" data-key="中文 学习 汉字 笔顺 入门 词汇">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh8/640/360" alt="学员按笔顺练习中文汉字书写" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">学习</span>
+            <h3>汉字笔顺记忆：把字形拆成部件来记</h3>
+            <p>先抓部件再记整体，配合中日韩中文对照词表，可以让入门阶段的词汇积累更轻松。</p>
+            <div class="meta"><span>2026-11-20</span><span>阅读 3 分钟</span></div>
+            <div class="interact">
+              <button class="mini like" data-count="22">♥ 赞 <span>22</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="翻译" data-key="中文 翻译 口译 语速 会议 现场">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh9/640/360" alt="口译员在会议现场进行中文翻译" loading="lazy"></div>
+          <div class="card-body">
+            <span class="chip">翻译</span>
+            <h3>会议口译前的准备清单：术语与流程</h3>
+            <p>提前拿到议程、确认关键术语、熟悉发言人口音，这三项准备往往决定中文口译现场的表现。</p>
+            <div class="meta"><span>2026-11-14</span><span>阅读 5 分钟</span></div>
+            <div class="interact">
+              <button class="mini like" data-count="15">♥ 赞 <span>15</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的资讯，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="phrase">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Phrase</span>
+        <h2>中日韩中文对照短语</h2>
+        <p>挑选高频场景短语，放在中日韩中文的语境中对照阅读。每次更新都会补充新的场景与例句，适合通勤路上快速复习。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>日常沟通</h3>
+          <div class="phrase"><b>请多关照</b><span>初次见面时的礼貌表达，对应中文语境中的客套语。</span></div>
+          <div class="phrase"><b>麻烦你确认一下</b><span>请求对方核对信息，语气中性偏礼貌。</span></div>
+          <div class="phrase"><b>我这边稍后再回复</b><span>表示需要时间处理，避免直接拒绝的生硬感。</span></div>
+          <div class="phrase"><b>先说一声谢谢</b><span>用于接受帮助前的提前致谢，常见于商务往来。</span></div>
+        </div>
+        <div class="panel">
+          <h3>商务与出行</h3>
+          <div class="phrase"><b>这是我们的报价单</b><span>报价沟通中的常用句，中文表达简洁明确。</span></div>
+          <div class="phrase"><b>想请您确认收货时间</b><span>物流沟通场景，兼具询问与请求语气。</span></div>
+          <div class="phrase"><b>我需要办理签证材料</b><span>出境事务中的常见表达，可用于通关与问询。</span></div>
+          <div class="phrase"><b>请帮我改成明天的房</b><span>住宿改期场景，动词结构简单易记。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="service" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Service</span>
+        <h2>服务方案与学习支持</h2>
+        <p>无论你是需要提升个人表达能力，还是希望团队的中文文件保持统一风格，都可以在中日韩中文的服务清单里找到匹配的组合。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh10/640/360" alt="中文一对一顾问为学员讲解学习计划" loading="lazy"></div>
+          <div class="card-body">
+            <h3>一对一中文字习顾问</h3>
+            <p>按目标拆解学习计划，每周复盘一次进度，并提供针对性的口语与书面反馈。</p>
+            <div class="meta"><span>按月订阅</span><span>可预约时段</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh11/640/360" alt="团队整理中文翻译文档与术语表" loading="lazy"></div>
+          <div class="card-body">
+            <h3>文件中文翻译与校对</h3>
+            <p>覆盖合同、产品说明、宣传文案等类型，交付前经过术语核对与语言润色两道流程。</p>
+            <div class="meta"><span>按字数计价</span><span>最快 48 小时</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/cjkzh12/640/360" alt="企业团队进行中文沟通培训" loading="lazy"></div>
+          <div class="card-body">
+            <h3>团队中文沟通培训</h3>
+            <p>为企业团队定制课程，围绕实际业务场景设计案例与练习，配合课后资料持续巩固。</p>
+            <div class="meta"><span>线上线下均可</span><span>支持定制</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于课程安排、翻译流程与学习节奏的高频疑问，集中整理在此，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>零基础可以报名中文课程吗？</summary>
+          <p>可以。入门课程从发音与常用句型开始，不要求任何中文基础，课程表中也标注了每节课的重点与作业量。</p>
+        </details>
+        <details>
+          <summary>中日韩中文翻译如何保证术语统一？</summary>
+          <p>项目启动时会先建立术语表，译员与校对人员共用同一份术语库，终稿前再做一次术语一致性检查。</p>
+        </details>
+        <details>
+          <summary>学习进度跟不上怎么办？</summary>
+          <p>可以联系学习顾问调整计划，把课时密度降低，同时获得对应的复习清单，按自己的节奏补齐薄弱环节。</p>
+        </details>
+        <details>
+          <summary>翻译交付时间可以压缩吗？</summary>
+          <p>小批量文档可在确认稿件后加急处理，具体时间取决于字数与专业程度，提交后会有明确的时间说明。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>中日韩中文</h4>
+        <p style="font-size:.9rem;color:#a9c6d4">面向中国、日本、韩国三地往来人群的中文学习与翻译服务平台，提供中文课程、双语资讯、对照短语与文件翻译支持。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#course">中文课程</a></li>
+          <li><a href="#news">双语资讯</a></li>
+          <li><a href="#phrase">对照短语</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务项目</h4>
+        <ul>
+          <li><a href="#service">学习顾问</a></li>
+          <li><a href="#service">文件翻译</a></li>
+          <li><a href="#service">团队培训</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与政策</h4>
+        <ul>
+          <li><a href="#top">回到页首</a></li>
+          <li><a href="#faq">答疑说明</a></li>
+          <li><a href="#main">内容索引</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 中日韩中文 · 中文学习与翻译服务</span>
+      <span>站长更新：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中日韩中文",
+  "url": "https://www.cjkzhongwen.example/",
+  "description": "中日韩中文门户，提供中日韩中文学习、中文翻译、双语对照与跨境中文资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.cjkzhongwen.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "中日韩中文",
+  "url": "https://www.cjkzhongwen.example/",
+  "description": "提供中文学习课程、双语资讯与文件翻译服务的中日韩中文平台。",
+  "areaServed": ["CN","JP","KR"],
+  "foundingDate": "2019"
+}
+</script>
+
+<script>
+(function(){
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<1024){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#newsList .card'));
+  var search=document.getElementById('newsSearch');
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var noResult=document.getElementById('noResult');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tag=c.getAttribute('data-tag');
+      var key=(c.getAttribute('data-key')||'')+' '+c.textContent.toLowerCase();
+      var matchTag=(activeTag==='all'||tag===activeTag);
+      var matchQ=(!q||key.toLowerCase().indexOf(q)>-1);
+      var show=matchTag&&matchQ;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+  }
+  search.addEventListener('input',applyFilter);
+  tagBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      activeTag=b.getAttribute('data-tag');
+      tagBtns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      applyFilter();
+    });
+  });
+
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?n+1:n;
+      showToast(liked?'感谢点赞':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0];
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');});
+      }else{
+        var t=document.createElement('textarea');
+        t.value=url;document.body.appendChild(t);t.select();
+        try{document.execCommand('copy');}catch(e){}
+        document.body.removeChild(t);
+        showToast('链接已复制');
+      }
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>400);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
